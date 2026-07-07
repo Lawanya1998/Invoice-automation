@@ -1,5 +1,7 @@
 # Invoice Automation System
 
+[![Tests](https://github.com/Lawanya1998/Invoice-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/Lawanya1998/Invoice-automation/actions/workflows/tests.yml)
+
 Automated invoice processing pipeline for supply chain and procurement
 operations. Raw invoice text goes in; validated, categorized, deduplicated
 ledger entries come out — with Slack alerts for anything that needs a human.
