@@ -77,13 +77,26 @@ Configuration is via environment variables (a `.env` file is also loaded):
 
 ## Usage
 
-Process an invoice from stdin:
+Process an invoice from stdin.
+
+Linux / macOS:
 
 ```bash
 export GROQ_API_KEY="your_key_here"
 echo "Invoice #INV-500 from Acme Metals Inc, dated 2026-07-01,
 total \$15,400 USD for aluminum sheet stock" | python invoice_processor.py
 ```
+
+Windows (PowerShell):
+
+```powershell
+$env:GROQ_API_KEY = "your_key_here"
+'Invoice #INV-500 from Acme Metals Inc, dated 2026-07-01, total $15,400 USD for aluminum sheet stock' | python invoice_processor.py
+```
+
+Alternatively, skip the shell setup entirely: create a `.env` file in the
+project folder containing `GROQ_API_KEY=your_key_here` — it is loaded
+automatically and already listed in `.gitignore`.
 
 Example results:
 
